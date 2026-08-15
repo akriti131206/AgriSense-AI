@@ -1,0 +1,11 @@
+[
+  { "id": "p1", "name": "Organic Basmati Rice", "category": "Grains", "price": 68, "unit": "kg", "seller": "Ramesh Farms, Punjab", "rating": 4.7, "stock": 420, "img": "rice", "tags": ["organic", "bestseller"] },
+  { "id": "p2", "name": "Farm-Fresh Wheat Flour", "category": "Grains", "price": 42, "unit": "kg", "seller": "Deshmukh Agro, Nashik", "rating": 4.5, "stock": 300, "img": "wheat", "tags": ["stone-ground"] },
+  { "id": "p3", "name": "Alphonso Mangoes", "category": "Fruits", "price": 550, "unit": "dozen", "seller": "Konkan Orchards", "rating": 4.9, "stock": 60, "img": "mango", "tags": ["seasonal", "premium"] },
+  { "id": "p4", "name": "Desi Cotton (Raw)", "category": "Fiber", "price": 6200, "unit": "quintal", "seller": "Patel Cotton Co.", "rating": 4.3, "stock": 25, "img": "cotton", "tags": ["raw"] },
+  { "id": "p5", "name": "Sugarcane Jaggery Blocks", "category": "Processed", "price": 85, "unit": "kg", "seller": "Kaveri Sweeteners", "rating": 4.6, "stock": 150, "img": "jaggery", "tags": ["chemical-free"] },
+  { "id": "p6", "name": "Hybrid Maize Seeds", "category": "Seeds", "price": 320, "unit": "kg pack", "seller": "AgriGrow Seeds Pvt Ltd", "rating": 4.4, "stock": 500, "img": "maize-seed", "tags": ["hybrid", "high-yield"] },
+  { "id": "p7", "name": "Vermicompost", "category": "Fertilizer", "price": 18, "unit": "kg", "seller": "Green Earth Organics", "rating": 4.8, "stock": 900, "img": "compost", "tags": ["organic"] },
+  { "id": "p8", "name": "Drip Irrigation Kit (1 acre)", "category": "Equipment", "price": 12500, "unit": "kit", "seller": "JalTech Systems", "rating": 4.5, "stock": 40, "img": "drip", "tags": ["water-saving"] },
+  { "id": "p9", "name": "Fresh Turmeric Rhizomes", "category": "Spices", "price": 95, "unit": "kg", "seller": "Erode Turmeric Growers", "rating": 4.6, "stock": 210, "img": "turmeric", "tags": ["fresh"] }
+]

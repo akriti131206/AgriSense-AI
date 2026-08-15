@@ -1,0 +1,58 @@
+{
+  "library": [
+    {
+      "id": "d1",
+      "name": "Leaf Blight",
+      "crop": "Wheat",
+      "confidence": 96,
+      "cause": "Fungal infection (Bipolaris sorokiniana) thriving in humid, warm conditions.",
+      "symptoms": ["Irregular brown lesions on leaves", "Yellowing around lesion edges", "Premature leaf drying"],
+      "treatment": "Apply Propiconazole 25% EC at 0.1% concentration, repeat after 10 days if symptoms persist.",
+      "organicRemedies": ["Neem oil spray (5ml/L water)", "Trichoderma-based soil treatment", "Remove and burn infected debris"],
+      "prevention": ["Use certified disease-free seeds", "Maintain 20-25cm row spacing for airflow", "Avoid overhead irrigation in evenings"],
+      "pesticides": ["Propiconazole 25% EC", "Mancozeb 75% WP"]
+    },
+    {
+      "id": "d2",
+      "name": "Bacterial Leaf Blight",
+      "crop": "Rice",
+      "confidence": 91,
+      "cause": "Xanthomonas oryzae bacteria entering through leaf wounds or hydathodes.",
+      "symptoms": ["Water-soaked streaks near leaf tips", "Yellow-to-white lesions along veins", "Wilting in seedlings"],
+      "treatment": "Spray Copper Oxychloride 50% WP at 3g/L, ensure fields are not waterlogged.",
+      "organicRemedies": ["Pseudomonas fluorescens foliar spray", "Cow-dung slurry soil treatment"],
+      "prevention": ["Balanced nitrogen application", "Use resistant varieties like IR64", "Proper field drainage"],
+      "pesticides": ["Copper Oxychloride 50% WP", "Streptocycline"]
+    },
+    {
+      "id": "d3",
+      "name": "Red Rot",
+      "crop": "Sugarcane",
+      "confidence": 89,
+      "cause": "Fungal pathogen Colletotrichum falcatum affecting the vascular system.",
+      "symptoms": ["Reddish discoloration inside stalk", "White patches in red tissue", "Foul smell from split cane"],
+      "treatment": "Uproot and destroy infected clumps; treat setts with Carbendazim before planting.",
+      "organicRemedies": ["Trichoderma viride sett treatment", "Crop rotation with legumes"],
+      "prevention": ["Use disease-free setts", "Avoid ratooning infected fields", "Hot water treatment of setts (50°C, 2hrs)"],
+      "pesticides": ["Carbendazim 50% WP"]
+    },
+    {
+      "id": "d4",
+      "name": "Cotton Leaf Curl Virus",
+      "crop": "Cotton",
+      "confidence": 84,
+      "cause": "Whitefly-transmitted begomovirus.",
+      "symptoms": ["Upward curling of leaves", "Thickened, vein-darkened leaves", "Stunted plant growth"],
+      "treatment": "Control whitefly vector with Imidacloprid 17.8% SL at recommended dose.",
+      "organicRemedies": ["Yellow sticky traps", "Neem-based whitefly repellent"],
+      "prevention": ["Use resistant Bt hybrids", "Remove alternate weed hosts", "Early sowing to escape peak whitefly season"],
+      "pesticides": ["Imidacloprid 17.8% SL", "Diafenthiuron 50% WP"]
+    }
+  ],
+  "history": [
+    { "id": "h1", "date": "2026-07-01", "crop": "Wheat", "disease": "Leaf Blight", "confidence": 96, "image": "wheat-leaf", "status": "Treated" },
+    { "id": "h2", "date": "2026-06-24", "crop": "Cotton", "disease": "Cotton Leaf Curl Virus", "confidence": 84, "image": "cotton-leaf", "status": "Monitoring" },
+    { "id": "h3", "date": "2026-06-10", "crop": "Rice", "disease": "Bacterial Leaf Blight", "confidence": 91, "image": "rice-leaf", "status": "Treated" },
+    { "id": "h4", "date": "2026-05-28", "crop": "Sugarcane", "disease": "Red Rot", "confidence": 89, "image": "cane-stalk", "status": "Resolved" }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "location": "Patna, Bihar",
+  "current": {
+    "tempC": 33,
+    "condition": "Partly Cloudy",
+    "humidity": 71,
+    "windKph": 14,
+    "rainChance": 40,
+    "sunrise": "05:24 AM",
+    "sunset": "07:02 PM",
+    "uvIndex": 7
+  },
+  "forecast": [
+    { "day": "Thu", "high": 34, "low": 27, "condition": "Cloudy", "rainChance": 40 },
+    { "day": "Fri", "high": 33, "low": 26, "condition": "Rain", "rainChance": 78 },
+    { "day": "Sat", "high": 31, "low": 25, "condition": "Rain", "rainChance": 85 },
+    { "day": "Sun", "high": 32, "low": 26, "condition": "Partly Cloudy", "rainChance": 35 },
+    { "day": "Mon", "high": 34, "low": 27, "condition": "Sunny", "rainChance": 10 },
+    { "day": "Tue", "high": 35, "low": 28, "condition": "Sunny", "rainChance": 5 },
+    { "day": "Wed", "high": 33, "low": 27, "condition": "Cloudy", "rainChance": 30 }
+  ],
+  "rainfallHistoryMm": [
+    { "week": "W1", "mm": 12 },
+    { "week": "W2", "mm": 28 },
+    { "week": "W3", "mm": 45 },
+    { "week": "W4", "mm": 33 },
+    { "week": "W5", "mm": 61 },
+    { "week": "W6", "mm": 22 }
+  ]
+}

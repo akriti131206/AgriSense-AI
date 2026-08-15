@@ -1,0 +1,210 @@
+/* ==========================================================================
+   AgriSense AI — Design Tokens
+   Display: Space Grotesk · Body: Inter · Data/Mono: IBM Plex Mono
+   Signature motif: the "growth ring" — a concentric arc used for progress,
+   loaders, and section dividers, echoing tree/crop growth rings.
+   ========================================================================== */
+:root {
+  /* --- brand palette (from brief) --- */
+  --clr-primary: #2E7D32;
+  --clr-primary-dark: #1B5E20;
+  --clr-primary-light: #66BB6A;
+  --clr-secondary: #FFFFFF;
+  --clr-accent: #F9A825;
+  --clr-accent-dark: #E65100;
+  --clr-bg: #F5F7F2;
+  --clr-bg-alt: #EAF0E4;
+  --clr-ink: #16241A;
+  --clr-ink-soft: #4B5A4F;
+  --clr-border: rgba(22, 36, 26, 0.09);
+  --clr-danger: #C62828;
+  --clr-info: #1565C0;
+
+  /* --- glass --- */
+  --glass-bg: rgba(255, 255, 255, 0.6);
+  --glass-border: rgba(255, 255, 255, 0.35);
+  --glass-blur: 14px;
+
+  /* --- elevation --- */
+  --shadow-sm: 0 2px 8px rgba(22, 36, 26, 0.06);
+  --shadow-md: 0 8px 24px rgba(22, 36, 26, 0.10);
+  --shadow-lg: 0 20px 48px rgba(22, 36, 26, 0.14);
+
+  /* --- radius --- */
+  --r-sm: 10px;
+  --r-md: 18px;
+  --r-lg: 28px;
+
+  /* --- type --- */
+  --f-display: "Space Grotesk", "Inter", sans-serif;
+  --f-body: "Inter", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", monospace;
+
+  /* --- motion --- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--clr-bg);
+  color: var(--clr-ink);
+  font-family: var(--f-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--f-display);
+  letter-spacing: -0.01em;
+  color: var(--clr-ink);
+}
+
+.font-mono { font-family: var(--f-mono); }
+
+a { color: inherit; text-decoration: none; }
+
+::selection { background: var(--clr-accent); color: #1a1a1a; }
+
+/* focus ring — always visible for keyboard users */
+a:focus-visible, button:focus-visible, input:focus-visible,
+textarea:focus-visible, select:focus-visible, [tabindex]:focus-visible {
+  outline: 2.5px solid var(--clr-accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* --- shared surfaces --- */
+.surface-card {
+  background: var(--clr-secondary);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s var(--ease-out), box-shadow 0.25s var(--ease-out);
+}
+.surface-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+
+.surface-glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-agri {
+  font-family: var(--f-body);
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 0.7rem 1.6rem;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.2s var(--ease-out), box-shadow 0.2s var(--ease-out), background 0.2s;
+  cursor: pointer;
+}
+.btn-agri:active { transform: scale(0.97); }
+
+.btn-agri-primary { background: var(--clr-primary); color: #fff; box-shadow: 0 6px 18px rgba(46,125,50,0.28); }
+.btn-agri-primary:hover { background: var(--clr-primary-dark); box-shadow: 0 8px 22px rgba(46,125,50,0.36); }
+
+.btn-agri-accent { background: var(--clr-accent); color: #2a1a00; box-shadow: 0 6px 18px rgba(249,168,37,0.32); }
+.btn-agri-accent:hover { background: var(--clr-accent-dark); color: #fff; }
+
+.btn-agri-ghost { background: transparent; color: var(--clr-primary); border: 1.5px solid var(--clr-primary); }
+.btn-agri-ghost:hover { background: rgba(46,125,50,0.08); }
+
+.btn-agri-outline-light { background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,0.6); }
+.btn-agri-outline-light:hover { background: rgba(255,255,255,0.14); }
+
+.section-eyebrow {
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--clr-primary);
+  font-weight: 600;
+}
+
+.text-soft { color: var(--clr-ink-soft); }
+
+.bg-agri-gradient {
+  background: radial-gradient(120% 140% at 10% -10%, #E8F5E9 0%, var(--clr-bg) 45%, var(--clr-bg) 100%);
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #E9EEE4 25%, #F3F6EF 37%, #E9EEE4 63%);
+  background-size: 400% 100%;
+  animation: skeleton-shimmer 1.4s ease infinite;
+  border-radius: var(--r-sm);
+}
+@keyframes skeleton-shimmer {
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0 50%; }
+}
+
+.scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: var(--clr-border); border-radius: 10px; }
+
+/* ==========================================================================
+   Dashboard shell — flex-based layout (no margin-offset hacks).
+   Sidebar is a normal flex item on desktop; on mobile it becomes a fixed
+   off-canvas panel that slides in, so it never overlaps page content.
+   ========================================================================== */
+.dashboard-shell {
+  display: flex;
+  align-items: stretch;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.dashboard-sidebar {
+  flex-shrink: 0;
+  width: var(--sidebar-w, 260px);
+  background: #fff;
+  border-right: 1px solid var(--clr-border);
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  overflow-y: auto;
+  z-index: 1050;
+  transition: width 0.25s ease, transform 0.25s ease;
+}
+
+.dashboard-main {
+  flex: 1 1 0%;
+  min-width: 0;
+  width: 100%;
+}
+
+@media (max-width: 991.98px) {
+  .dashboard-sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 260px !important;
+    transform: translateX(-100%);
+    box-shadow: var(--shadow-lg);
+  }
+  .dashboard-sidebar.mobile-open { transform: translateX(0); }
+}
+
+.dashboard-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(22, 36, 26, 0.4);
+  z-index: 1040;
+}
+

@@ -1,0 +1,18 @@
+{
+  "seedRates": {
+    "Wheat": { "seedsPerAcre": 45, "unit": "kg", "spacingCm": 20, "costPerKg": 38 },
+    "Rice": { "seedsPerAcre": 25, "unit": "kg", "spacingCm": 15, "costPerKg": 65 },
+    "Maize": { "seedsPerAcre": 8, "unit": "kg", "spacingCm": 45, "costPerKg": 320 },
+    "Cotton": { "seedsPerAcre": 2.5, "unit": "kg", "spacingCm": 60, "costPerKg": 850 },
+    "Sugarcane": { "seedsPerAcre": 3200, "unit": "setts", "spacingCm": 90, "costPerKg": 4 }
+  },
+  "waterRates": {
+    "Wheat": { "litersPerAcrePerDay": 18000, "costPerKilo": 0.9 },
+    "Rice": { "litersPerAcrePerDay": 42000, "costPerKilo": 0.9 },
+    "Maize": { "litersPerAcrePerDay": 15000, "costPerKilo": 0.9 },
+    "Cotton": { "litersPerAcrePerDay": 20000, "costPerKilo": 0.9 },
+    "Sugarcane": { "litersPerAcrePerDay": 35000, "costPerKilo": 0.9 }
+  },
+  "soilFactor": { "Clay": 1.15, "Loamy": 1.0, "Sandy": 0.85, "Silty": 1.05 },
+  "weatherFactor": { "Hot & Dry": 1.25, "Normal": 1.0, "Humid": 0.85, "Rainy": 0.6 }
+}

@@ -1,0 +1,20 @@
+{
+  "breakdown": [
+    { "name": "Seeds", "value": 8500, "color": "#2E7D32" },
+    { "name": "Water", "value": 4200, "color": "#1565C0" },
+    { "name": "Labor", "value": 15600, "color": "#F9A825" },
+    { "name": "Machinery", "value": 9800, "color": "#6D4C41" },
+    { "name": "Fertilizer", "value": 7200, "color": "#8D6E63" },
+    { "name": "Pesticides", "value": 5100, "color": "#C62828" },
+    { "name": "Transportation", "value": 3400, "color": "#00897B" },
+    { "name": "Miscellaneous", "value": 2200, "color": "#78909C" }
+  ],
+  "monthly": [
+    { "month": "Feb", "expense": 12000, "revenue": 0 },
+    { "month": "Mar", "expense": 15500, "revenue": 0 },
+    { "month": "Apr", "expense": 9800, "revenue": 4200 },
+    { "month": "May", "expense": 7200, "revenue": 38900 },
+    { "month": "Jun", "expense": 11400, "revenue": 6100 },
+    { "month": "Jul", "expense": 6300, "revenue": 2200 }
+  ]
+}

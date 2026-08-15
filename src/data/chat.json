@@ -1,0 +1,14 @@
+{
+  "suggestions": [
+    "Why are my wheat leaves turning yellow?",
+    "Best time to irrigate rice this week?",
+    "How to increase soil nitrogen naturally?",
+    "What's the market price trend for cotton?"
+  ],
+  "languages": ["English", "Hindi", "Bhojpuri", "Marathi", "Tamil", "Telugu"],
+  "history": [
+    { "id": "m1", "role": "assistant", "text": "Namaste! I'm your AI Farm Assistant. Ask me about crops, weather, pests, or prices — I'm here to help.", "time": "09:00 AM" },
+    { "id": "m2", "role": "user", "text": "Why are my wheat leaves turning yellow at the tips?", "time": "09:01 AM" },
+    { "id": "m3", "role": "assistant", "text": "This is often a sign of nitrogen deficiency or early-stage leaf blight. Check for brown lesions too — if present, it's likely fungal. I'd recommend a leaf-tissue test and a light urea top-dressing if none is found.", "time": "09:01 AM" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "cropGrowth": [
+    { "week": "Wk 1", "height": 5 }, { "week": "Wk 2", "height": 12 }, { "week": "Wk 3", "height": 22 },
+    { "week": "Wk 4", "height": 34 }, { "week": "Wk 5", "height": 48 }, { "week": "Wk 6", "height": 61 },
+    { "week": "Wk 7", "height": 70 }, { "week": "Wk 8", "height": 76 }
+  ],
+  "diseaseTrends": [
+    { "month": "Feb", "cases": 4 }, { "month": "Mar", "cases": 7 }, { "month": "Apr", "cases": 5 },
+    { "month": "May", "cases": 9 }, { "month": "Jun", "cases": 12 }, { "month": "Jul", "cases": 6 }
+  ],
+  "waterUsage": [
+    { "month": "Feb", "liters": 210000 }, { "month": "Mar", "liters": 265000 }, { "month": "Apr", "liters": 340000 },
+    { "month": "May", "liters": 410000 }, { "month": "Jun", "liters": 380000 }, { "month": "Jul", "liters": 300000 }
+  ],
+  "userGrowth": [
+    { "month": "Feb", "farmers": 1200, "buyers": 400 }, { "month": "Mar", "farmers": 1450, "buyers": 520 },
+    { "month": "Apr", "farmers": 1780, "buyers": 690 }, { "month": "May", "farmers": 2100, "buyers": 880 },
+    { "month": "Jun", "farmers": 2600, "buyers": 1120 }, { "month": "Jul", "farmers": 3050, "buyers": 1390 }
+  ],
+  "marketplaceStats": [
+    { "category": "Grains", "listings": 340 }, { "category": "Fruits", "listings": 210 },
+    { "category": "Seeds", "listings": 180 }, { "category": "Equipment", "listings": 95 },
+    { "category": "Fertilizer", "listings": 150 }
+  ],
+  "adminSummary": { "totalUsers": 4440, "farmers": 3050, "buyers": 1390, "listings": 975, "diseasesDetected": 1284, "revenueInr": 4820000 }
+}

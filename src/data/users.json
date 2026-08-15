@@ -1,0 +1,5 @@
+[
+  { "id": "u1", "name": "Ravi Kumar", "email": "ravi@agrisense.ai", "role": "farmer", "avatar": "R", "location": "Patna, Bihar", "phone": "+91 98765 43210", "joined": "2025-11-02" },
+  { "id": "u2", "name": "Ananya Singh", "email": "ananya@agrisense.ai", "role": "buyer", "avatar": "A", "location": "Lucknow, UP", "phone": "+91 91234 56780", "joined": "2026-01-18" },
+  { "id": "u3", "name": "Admin User", "email": "admin@agrisense.ai", "role": "admin", "avatar": "AD", "location": "HQ", "phone": "+91 90000 00000", "joined": "2025-01-01" }
+]

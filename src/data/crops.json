@@ -1,0 +1,7 @@
+[
+  { "id": "c1", "name": "Wheat", "variety": "HD-2967", "stage": "Flowering", "healthScore": 88, "areaAcres": 4.5, "plantedOn": "2026-01-12", "expectedHarvest": "2026-05-02", "icon": "wheat" },
+  { "id": "c2", "name": "Rice", "variety": "Basmati-1121", "stage": "Tillering", "healthScore": 74, "areaAcres": 6.2, "plantedOn": "2026-06-01", "expectedHarvest": "2026-10-10", "icon": "rice" },
+  { "id": "c3", "name": "Sugarcane", "variety": "Co-0238", "stage": "Grand Growth", "healthScore": 91, "areaAcres": 3.0, "plantedOn": "2025-03-15", "expectedHarvest": "2026-02-20", "icon": "sugarcane" },
+  { "id": "c4", "name": "Cotton", "variety": "Bt-Bunny", "stage": "Boll Formation", "healthScore": 63, "areaAcres": 2.8, "plantedOn": "2026-04-20", "expectedHarvest": "2026-11-15", "icon": "cotton" },
+  { "id": "c5", "name": "Maize", "variety": "DKC-9144", "stage": "Vegetative", "healthScore": 80, "areaAcres": 5.1, "plantedOn": "2026-06-10", "expectedHarvest": "2026-09-25", "icon": "maize" }
+]

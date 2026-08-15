@@ -1,0 +1,14 @@
+{
+  "history": [
+    { "season": "Rabi '24", "predicted": 42, "actual": 39 },
+    { "season": "Kharif '24", "predicted": 55, "actual": 58 },
+    { "season": "Rabi '25", "predicted": 47, "actual": 45 },
+    { "season": "Kharif '25", "predicted": 61, "actual": 63 },
+    { "season": "Rabi '26", "predicted": 50, "actual": null }
+  ],
+  "riskFactors": [
+    { "factor": "Rainfall variability", "level": "Medium" },
+    { "factor": "Soil nitrogen deficit", "level": "Low" },
+    { "factor": "Pest pressure (aphids)", "level": "High" }
+  ]
+}
